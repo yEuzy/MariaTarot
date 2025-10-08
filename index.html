@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulta Espiritual - Maria Rita</title>
+  <style>
+    /* ===== ESTILO GERAL ===== */
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      background-color: #800000; /* Marsala principal */
+      font-family: "Poppins", Arial, sans-serif;
+      color: #fff;
+    }
+
+    /* ===== CABEÇALHO ===== */
+    header {
+      position: absolute;
+      top: 15px;
+      left: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background-color: rgba(0, 0, 0, 0.3);
+      padding: 8px 12px;
+      border-radius: 12px;
+    }
+
+    header img {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      border: 2px solid #fff;
+      object-fit: cover;
+    }
+
+    header h2 {
+      color: #fff;
+      font-weight: 600;
+      font-size: 18px;
+      margin: 0;
+    }
+
+    /* ===== TÍTULO ===== */
+    h1 {
+      color: #fff;
+      font-weight: 600;
+      margin-bottom: 10px;
+      text-shadow: 0 0 6px rgba(0, 0, 0, 0.5);
+    }
+
+    /* ===== BOTÕES ===== */
+    .botao {
+      background-color: #1a1a1a; /* Preto de apoio */
+      color: #fff;
+      border: 2px solid #c79a9a; /* tom suave de marsala */
+      border-radius: 10px;
+      padding: 14px 28px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      width: 260px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+    }
+
+    .botao:hover {
+      background-color: #a12c2c; /* variação marsala */
+      transform: translateY(-3px);
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.6);
+      border-color: #fff;
+    }
+
+    .botao a {
+      text-decoration: none;
+      color: white;
+      display: block;
+    }
+
+    /* ===== PREÇOS ===== */
+    .preco {
+      font-size: 15px;
+      color: #ffeaea;
+      margin-top: -10px;
+      margin-bottom: 5px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <!-- Substitua o src pela foto real da taróloga -->
+    <img src="Foto.png" alt="Foto da Taróloga">
+    <h2>Maria Rita</h2>
+  </header>
+
+  <h1>Escolha sua consulta</h1>
+
+    <button class="botao">Uma pergunta - R$ 0,50</button>
+  </div>
+
+  <div>
+    <button class="botao">Duas perguntas - R$ 1,00</button>
+  </div>
+
+  <div>
+    <button class="botao">Três perguntas - R$ 3,00</button>
+  </div>
+
+  <div>
+    <button class="botao">
+      <a href="https://api.whatsapp.com/send/?phone=5534996722366&text=Olá,%20desejo%20visitar%20o%20Templo%20de%20Afrodite" target="_blank" rel="noopener noreferrer">
+        O Templo de Afrodite - R$ 5,00
+      </a>
+    </button>
+  </div>
+
+  <script>
+    // Funcionalidade dos botões
+    const botoes = document.querySelectorAll(".botao");
+
+    botoes[0].addEventListener("click", () => {
+      window.open("https://api.whatsapp.com/send/?phone=5534996722366&text=Olá,%20quero%20fazer%20uma%20pergunta.", "_blank");
+    });
+
+    botoes[1].addEventListener("click", () => {
+      window.open("https://api.whatsapp.com/send/?phone=5534996722366&text=Olá,%20quero%20fazer%20duas%20perguntas.", "_blank");
+    });
+
+    botoes[2].addEventListener("click", () => {
+      window.open("https://api.whatsapp.com/send/?phone=5534996722366&text=Olá,%20quero%20fazer%20três%20perguntas.", "_blank");
+    });
+  </script>
+</body>
+</html>
